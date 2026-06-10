@@ -1,4 +1,3 @@
-# Proyecto Maven Git
-
-Proyecto desarrollado por Maicol Ruiz Calle
-Curso: Lenguaje de Programación II
+# T2_Git_MaicolRuiz
+# Proyecto Maven para control de versiones con Git y GitHub.
+# Desarrollado por: Maicol Ruiz
